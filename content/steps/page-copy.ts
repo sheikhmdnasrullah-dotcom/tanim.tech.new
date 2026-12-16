@@ -20,7 +20,7 @@ export type SectionId =
 /* Metadata is copy too. It lives here for the same reason the headings do:
    nothing under app/steps/ holds a string. */
 export const META = {
-  title: 'The Steps · SlideIn Venture',
+  title: 'The Steps · Nasrullah Tanim',
   description:
     'Every step of content production and cold outreach, in order, with the day it happens and the reason it is there.',
 };

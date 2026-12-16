@@ -275,7 +275,7 @@ export default function Navbar() {
           <Link
             href="/"
             className="lg:hidden flex items-center pl-1 pr-2"
-            aria-label="SlideIn Venture — home"
+            aria-label="Nasrullah Tanim — home"
             onClick={() => setMobileOpen(false)}
           >
             <LogoMark size={30} rounded={10} />

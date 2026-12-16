@@ -139,9 +139,9 @@ export const FRAMEWORK_OUTCOME = {
   label: 'More clients, faster',
 };
 
-/** `YOU` or `SLIDEIN`. One place, so the two variants cannot disagree. */
+/** `YOU` or `TANIM`. One place, so the two variants cannot disagree. */
 export function ownerTag(owner: Owner): string {
-  return owner === 'client' ? 'YOU' : 'SLIDEIN';
+  return owner === 'client' ? 'YOU' : 'TANIM';
 }
 
 /* ── Derived, never typed ───────────────────────────────────────────────────

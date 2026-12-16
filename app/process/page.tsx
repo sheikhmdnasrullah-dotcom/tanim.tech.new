@@ -3,7 +3,7 @@ import Section from '@/components/Section';
 import ProcessFlowChart from '@/components/Process/ProcessFlowChart';
 
 export const metadata: Metadata = {
-  title: 'Process · SlideIn Venture',
+  title: 'Process · Nasrullah Tanim',
   description: 'The complete step by step process for content production and outreach.',
 };
 

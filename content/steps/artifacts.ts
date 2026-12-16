@@ -203,7 +203,7 @@ export const LEAD_INTELLIGENCE = [
    by a hairline to the intelligence field that produced it, which is a better
    answer to "is this AI slop" than any claim about quality could be. */
 export const SAMPLE_EMAIL = {
-  from: 'tanim@slideinventure.com',
+  from: 'hello@tanim.social',
   to: 'Head of Marketing',
   subject: 'the six week case study problem',
   /* Segments render in order. A segment with a `source` is highlighted and

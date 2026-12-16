@@ -21,7 +21,7 @@
 
 export const PROFILE = {
   name: 'Nasrullah Tanim',
-  role: 'Founder, SlideIn Venture',
+  role: 'Content & Outreach Systems',
   image: '/profile.png',
 } as const;
 

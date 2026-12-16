@@ -255,7 +255,7 @@ export default function SolutionsPage() {
                   ))}
                 </div>
                 <div className="bg-[var(--surface)] border border-[var(--rule)] rounded-lg px-4 py-1.5 text-[12px] font-[500] text-[var(--muted)]">
-                  📊 SlideIn Venture — Solutions Overview
+                  📊 Solutions Overview
                 </div>
               </div>
 
@@ -528,7 +528,7 @@ export default function SolutionsPage() {
             Ready to get started?
           </h2>
           <p className="body-copy text-sm text-[var(--muted)] max-w-[500px] mx-auto mb-10">
-              Join hundreds of founders who are already using SlideIn Venture to grow their business.
+              Join founders who are already working with me to grow their business.
             </p>
 
             <div className="flex items-center justify-center gap-4 flex-wrap">

@@ -22,7 +22,7 @@ export default function Footer() {
        need a bleed — a seam is enough to keep the join from reading printed. */
     <Section as="footer" tone="terminal" pad="none" seam>
       <div className="mx-auto max-w-[1200px] px-6 py-16 md:px-10 md:py-20">
-        <SectionRule index="04" label="Index" coordinate="SIV · FOOTER" />
+        <SectionRule index="04" label="Index" coordinate="TANIM · FOOTER" />
 
         <div className="mt-12 grid grid-cols-1 gap-12 md:grid-cols-[1.4fr_1fr]">
           {/* ── Brand ─────────────────────────────────────────────────── */}
@@ -61,7 +61,7 @@ export default function Footer() {
 
         {/* ── System metadata row ─────────────────────────────────────── */}
         <div className="mt-16 flex flex-wrap items-center justify-between gap-4 border-t border-[var(--rule)] pt-6">
-          <MonoLabel>© {year} SlideIn Venture</MonoLabel>
+          <MonoLabel>© {year} Nasrullah Tanim</MonoLabel>
           <div className="flex items-center gap-5">
             <MonoLabel>Grid · 28px</MonoLabel>
             <span className="h-3 w-px bg-[var(--rule-strong)]" aria-hidden />

@@ -54,7 +54,7 @@ export function OwnerTag({
         className,
       )}
     >
-      {yours ? 'YOU' : 'SLIDEIN'}
+      {yours ? 'YOU' : 'TANIM'}
     </span>
   );
 }

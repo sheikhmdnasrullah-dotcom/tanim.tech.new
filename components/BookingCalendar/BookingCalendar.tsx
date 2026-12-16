@@ -393,7 +393,7 @@ export default function BookingCalendar() {
                 </div>
                 <div>
                   <p className="text-[13.5px] font-[600] text-[#191919] leading-tight">Nasrullah Tanim</p>
-                  <p className="text-[11.5px] text-[#9B9A97] leading-tight">SlideIn Venture · Founder</p>
+                  <p className="text-[11.5px] text-[#9B9A97] leading-tight">Content & Outreach Systems</p>
                 </div>
               </div>
               <a

@@ -39,7 +39,7 @@ export const ACTS: Act[] = [
     id: 'act-1',
     index: 'ACT I',
     name: 'Before the camera',
-    pill: 'SLIDEIN · YOU DO NOTHING',
+    pill: 'TANIM · YOU DO NOTHING',
     owner: 'slidein',
   },
   {
@@ -53,7 +53,7 @@ export const ACTS: Act[] = [
     id: 'act-3',
     index: 'ACT III',
     name: 'After the camera',
-    pill: 'SLIDEIN · YOU DO NOTHING UNTIL APPROVAL',
+    pill: 'TANIM · YOU DO NOTHING UNTIL APPROVAL',
     owner: 'slidein',
   },
 ];

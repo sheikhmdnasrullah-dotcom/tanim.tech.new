@@ -7,8 +7,8 @@ import { displayFace, bodyFace, monoFace } from "./fonts";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "SlideIn Venture",
-  description: "Helping Creators with Content Production, Outreach, and Backend Tasks.",
+  title: "Nasrullah Tanim",
+  description: "Personal portfolio of Nasrullah Tanim — Content Production, Outreach Systems, and Backend Tasks.",
 };
 
 /* One theme, so one colour. This is the paper the page is made of — it tells

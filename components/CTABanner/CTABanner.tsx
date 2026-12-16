@@ -15,12 +15,12 @@ interface CTABannerProps {
 
 export default function CTABanner({
   eyebrow = 'Get started today',
-  headline = 'Start with SlideIn Venture, free',
-  subtext = 'Join millions of teams who use SlideIn Venture to do their best work.',
-  primaryLabel = 'Get SlideIn Venture free',
-  primaryHref = '/signup',
-  secondaryLabel = 'Request a demo',
-  secondaryHref = '/demo',
+  headline = "Let's build your growth engine",
+  subtext = 'Full-cycle content production and outreach systems tailored for founders.',
+  primaryLabel = "Let's Talk",
+  primaryHref = '/contact',
+  secondaryLabel = 'See the process',
+  secondaryHref = '/process',
 }: CTABannerProps) {
   return (
      <section className="relative py-24 overflow-hidden">

@@ -14,9 +14,9 @@
  */
 
 export const BRAND = {
-  /** Centre hub artwork. e.g. '/logos/slidein-mark.svg' */
+  /** Centre hub artwork. */
   logo: undefined as string | undefined,
-  name: 'SlideIn Venture',
+  name: 'Nasrullah Tanim',
 };
 
 export type IconKey =

@@ -1,5 +1,5 @@
 /**
- * BRAND — SlideIn Venture
+ * BRAND — Nasrullah Tanim
  * ---------------------------------------------------------------------------
  * The identity is a WORDMARK. There is no icon mark, by decision — the drawn
  * two-tone "S" that used to live here was removed from the navbar, the footer
@@ -33,14 +33,14 @@ export function LogoWordmark({
   return (
     <span className={cn('wordmark', className)} style={{ fontSize: size }}>
       <span className="wordmark-name" aria-hidden>
-        SlideIn
+        Nasrullah
       </span>
       <span className="wordmark-qualifier" aria-hidden>
-        Venture
+        Tanim
       </span>
-      {/* One accessible name for the pair, so a screen reader hears the brand
-          rather than "SlideIn" and "VENTURE" as two unrelated fragments. */}
-      <span className="sr-only">SlideIn Venture</span>
+      {/* One accessible name for the pair, so a screen reader hears the name
+          rather than two unrelated fragments. */}
+      <span className="sr-only">Nasrullah Tanim</span>
     </span>
   );
 }

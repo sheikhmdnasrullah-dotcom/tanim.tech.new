@@ -5,8 +5,8 @@ import PriceStatement from '@/components/Pricing/PriceStatement';
 import RolesTable from '@/components/Pricing/RolesTable';
 
 export const metadata: Metadata = {
-  title: 'Pricing · SlideIn Venture',
-  description: 'We will handle your content and outreach operation for $3,999/month.',
+  title: 'Pricing · Nasrullah Tanim',
+  description: 'Content and outreach systems for $3,999/month.',
 };
 
 /**
